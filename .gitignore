@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# ML model artifacts
+*.h5
+*.pkl
+*.pth
+*.pt
+*.onnx
+plantative-ml/models/
+plantative-ml/data/
+
+# Temporary files
+*.tmp
+*.swp

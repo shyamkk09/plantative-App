@@ -1,0 +1,12 @@
+torch>=2.1.0
+torchvision>=0.16.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+streamlit>=1.33.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+pyttsx3>=2.90
+pandas>=2.0.0
+scikit-learn>=1.2.0
+gTTS>=2.3.0
